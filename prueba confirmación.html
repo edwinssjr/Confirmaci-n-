@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Confirmación de Asistencia</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background: linear-gradient(to right, #f9e4d4, #f6f0ea);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .form-container {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      max-width: 400px;
+      text-align: center;
+    }
+    h2 {
+      color: #6b4e3d;
+      margin-bottom: 20px;
+      font-family: 'Brush Script MT', cursive;
+      font-size: 2em;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    button {
+      background: #d4a373;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+    }
+    button:hover {
+      background: #b5835a;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Confirma tu Asistencia</h2>
+    <form action="https://formsubmit.co/santiagoedwin325@gmail.com" method="POST">
+      <input type="text" name="nombre" placeholder="Tu nombre" required>
+      <input type="email" name="email" placeholder="Tu correo" required>
+      <select name="asistencia" required>
+        <option value="">¿Asistirás?</option>
+        <option value="Sí">Sí, con mucho gusto</option>
+        <option value="No">No podré asistir</option>
+      </select>
+      <input type="number" name="acompañantes" placeholder="Número de acompañantes">
+      
+      <!-- Opcional: evita spam -->
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://tu-sitio.com/gracias.html">
+      
+      <button type="submit">Enviar Confirmación</button>
+    </form>
+  </div>
+</body>
+</html>
